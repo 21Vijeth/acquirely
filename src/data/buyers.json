@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Innovate Capital",
+    "industryInterest": "SaaS, HealthTech",
+    "budgetRange": "$500K - $2M",
+    "location": "Remote",
+    "timeline": "Within 6 months",
+    "acquisitionHistory": "Acquired 3 SaaS companies in the last 2 years.",
+    "motivation": "Expanding our portfolio with high-growth potential businesses.",
+    "proofOfFunds": true
+  },
+  {
+    "id": 2,
+    "name": "Growth Partners LLC",
+    "industryInterest": "E-commerce, FinTech",
+    "budgetRange": "$1M - $5M",
+    "location": "New York, NY",
+    "timeline": "Looking to acquire in 3 months",
+    "acquisitionHistory": "Previously purchased a leading e-commerce platform.",
+    "motivation": "Strategic growth in the direct-to-consumer space.",
+    "proofOfFunds": true
+  }
+]

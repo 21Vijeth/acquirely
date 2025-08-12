@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* This ensures our new base font size from the theme is applied to the entire app */
+html {
+  font-size: 14px; /* You can adjust this slightly, e.g., 15px, if 14px feels too small */
+}

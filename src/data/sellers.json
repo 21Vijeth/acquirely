@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "businessType": "SaaS",
+    "reasonForSelling": "Founder is retiring.",
+    "revenueRange": "$1M - $3M ARR",
+    "keyAssets": "Proprietary software, 20,000 active users, established brand.",
+    "dealUrgency": "High"
+  }
+]

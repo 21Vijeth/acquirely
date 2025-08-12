@@ -1,0 +1,61 @@
+.
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── public
+│   └── vite.svg
+├── README.md
+├── src
+│   ├── App.css
+│   ├── App.jsx
+│   ├── assets
+│   │   └── logo.svg
+│   ├── components
+│   │   ├── acquisition
+│   │   │   ├── AIChatBubble.jsx
+│   │   │   ├── AIChatWindow.jsx
+│   │   │   ├── ClosingWorkspace.jsx
+│   │   │   ├── DealChat.jsx
+│   │   │   ├── LOIViewerModal.jsx
+│   │   │   └── LOIWorkspace.jsx
+│   │   ├── BuyerCard.jsx
+│   │   ├── closing
+│   │   │   ├── AssetTransfer.jsx
+│   │   │   ├── ComplianceCheck.jsx
+│   │   │   ├── EscrowPayment.jsx
+│   │   │   ├── FinalContractViewer.jsx
+│   │   │   └── PostClosingHandover.jsx
+│   │   ├── diligence
+│   │   │   ├── AIReportModal.jsx
+│   │   │   ├── DiligenceProgress.jsx
+│   │   │   └── DocumentChecklist.jsx
+│   │   ├── Header.jsx
+│   │   ├── introduction
+│   │   │   ├── IntroductionWorkspace.jsx
+│   │   │   ├── NDAViewer.jsx
+│   │   │   └── Scheduler.jsx
+│   │   └── SellerCard.jsx
+│   ├── data
+│   │   ├── buyers.json
+│   │   └── sellers.json
+│   ├── hooks
+│   │   └── useLocalStorageState.js
+│   ├── index.css
+│   ├── main.jsx
+│   └── pages
+│       ├── AcquisitionDashboard.jsx
+│       ├── BuyerDashboard.jsx
+│       ├── BuyerProfile.jsx
+│       ├── Home.jsx
+│       ├── Login.jsx
+│       ├── Onboarding.jsx
+│       ├── Register.jsx
+│       ├── SellerDashboard.jsx
+│       └── SellerProfile.jsx
+├── structure.txt
+├── tailwind.config.js
+└── vite.config.js
+
+12 directories, 47 files
